@@ -1,0 +1,11 @@
+import { z } from "zod";
+
+export const taskCommentParamsSchema = z.object({
+  taskId: z.string().min(1),
+});
+
+export const createCommentSchema = z.object({
+  content: z.string().trim().min(1).max(1000),
+});
+
+export type CreateCommentInput = z.infer<typeof createCommentSchema>;

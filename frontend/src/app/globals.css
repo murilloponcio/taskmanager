@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --surface-soft: rgba(241, 245, 249, 0.72);
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --hero: #0f172a;
+  --hero-foreground: #f8fafc;
+  --input-bg: #ffffff;
+  --input-text: #0f172a;
+  --shadow-color: rgba(15, 23, 42, 0.08);
+}
+
+html.dark {
+  color-scheme: dark;
+  --background: #020617;
+  --foreground: #e2e8f0;
+  --muted: #94a3b8;
+  --surface: #0f172a;
+  --surface-alt: #111827;
+  --surface-soft: rgba(15, 23, 42, 0.82);
+  --border: #1e293b;
+  --border-strong: #334155;
+  --hero: #020617;
+  --hero-foreground: #e2e8f0;
+  --input-bg: #0b1220;
+  --input-text: #e2e8f0;
+  --shadow-color: rgba(2, 6, 23, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-surface-soft: var(--surface-soft);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-hero: var(--hero);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-input-bg: var(--input-bg);
+  --color-input-text: var(--input-text);
+  --font-inter: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+input,
+textarea,
+select,
+div,
+section,
+article,
+header,
+aside,
+main {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}
